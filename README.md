@@ -18,14 +18,8 @@ Modern HTTP reverse proxy and load balancer on FreeBSD.
 | **Source** | [https://github.com/traefik/traefik](https://github.com/traefik/traefik) |
 | **Website** | [https://traefik.io/](https://traefik.io/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `k8s` / `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -114,6 +108,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Traefik** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install traefik
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -160,6 +162,13 @@ Open `http://<server>:80` from another machine (the server's own browser can't u
 | `80` | TCP | HTTP |
 | `443` | TCP | HTTPS |
 | `8080` | TCP | Dashboard/API |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `k8s` / `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
+| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
