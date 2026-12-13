@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T23:05:14Z",
+  "generated": "2026-12-13T23:11:53Z",
   "image": "traefik",
   "tags": {
     "latest": {
@@ -4297,9 +4297,9 @@
       }
     },
     "pkg-latest": {
-      "app_version": "3.7.20",
+      "app_version": "3.7.21_1",
       "arch": "amd64",
-      "generated": "2026-12-04T11:00:09Z",
+      "generated": "2026-12-13T23:11:12Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -4364,7 +4364,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -4483,7 +4483,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -4504,7 +4504,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -4546,7 +4546,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -4560,14 +4560,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -4588,7 +4588,7 @@
               "MIT"
             ],
             "name": "traefik",
-            "version": "3.7.20"
+            "version": "3.7.21_1"
           }
         ],
         "go": [
@@ -6420,7 +6420,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           }
         ],
         "java": [],
