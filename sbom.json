@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-13T23:11:53Z",
+  "generated": "2026-12-17T23:07:31Z",
   "image": "traefik",
   "tags": {
     "latest": {
-      "app_version": "v3.8.2",
+      "app_version": "v3.8.3",
       "arch": "amd64",
-      "generated": "2026-12-11T23:04:32Z",
+      "generated": "2026-12-17T23:06:45Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -514,12 +514,12 @@
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/ec2",
             "purl": "",
-            "version": "v1.203.1"
+            "version": "v1.205.0"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/ecs",
             "purl": "",
-            "version": "v1.53.15"
+            "version": "v1.53.16"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding",
@@ -549,7 +549,7 @@
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/ssm",
             "purl": "",
-            "version": "v1.56.13"
+            "version": "v1.57.0"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/sso",
@@ -674,7 +674,7 @@
           {
             "name": "github.com/deepmap/oapi-codegen",
             "purl": "",
-            "version": "v1.9.1"
+            "version": "v1.10.0"
           },
           {
             "name": "github.com/desertbit/timer",
@@ -694,12 +694,12 @@
           {
             "name": "github.com/docker/cli",
             "purl": "",
-            "version": "v29.8.1+incompatible"
+            "version": "v29.10.2+incompatible"
           },
           {
             "name": "github.com/docker/go-connections",
             "purl": "",
-            "version": "v0.8.1"
+            "version": "v0.8.2"
           },
           {
             "name": "github.com/docker/go-units",
@@ -779,7 +779,7 @@
           {
             "name": "github.com/go-acme/lego/v5",
             "purl": "",
-            "version": "v5.9.0"
+            "version": "v5.10.3"
           },
           {
             "name": "github.com/go-acme/tencentclouddnspod",
@@ -1259,7 +1259,7 @@
           {
             "name": "github.com/miekg/dns",
             "purl": "",
-            "version": "v1.1.73"
+            "version": "v1.1.74"
           },
           {
             "name": "github.com/mimuret/golang-iij-dpf",
@@ -1304,12 +1304,12 @@
           {
             "name": "github.com/moby/moby/api",
             "purl": "",
-            "version": "v1.56.0"
+            "version": "v1.57.1"
           },
           {
             "name": "github.com/moby/moby/client",
             "purl": "",
-            "version": "v0.6.0"
+            "version": "v0.6.4"
           },
           {
             "name": "github.com/modern-go/concurrent",
@@ -1339,7 +1339,7 @@
           {
             "name": "github.com/nrdcg/bunny-go",
             "purl": "",
-            "version": "v0.1.0"
+            "version": "v0.2.0"
           },
           {
             "name": "github.com/nrdcg/desec",
@@ -1349,7 +1349,7 @@
           {
             "name": "github.com/nrdcg/freemyip",
             "purl": "",
-            "version": "v0.3.0"
+            "version": "v0.3.1"
           },
           {
             "name": "github.com/nrdcg/goacmedns",
@@ -1369,7 +1369,7 @@
           {
             "name": "github.com/nrdcg/namesilo",
             "purl": "",
-            "version": "v0.5.0"
+            "version": "v0.5.1"
           },
           {
             "name": "github.com/nrdcg/nodion",
@@ -1649,7 +1649,7 @@
           {
             "name": "github.com/traefik/traefik/v3",
             "purl": "",
-            "version": "v3.8.2"
+            "version": "v3.8.3"
           },
           {
             "name": "github.com/traefik/yaegi",
@@ -1919,7 +1919,7 @@
           {
             "name": "golang.org/x/crypto",
             "purl": "",
-            "version": "v0.59.0"
+            "version": "v0.61.0"
           },
           {
             "name": "golang.org/x/exp",
@@ -1934,7 +1934,7 @@
           {
             "name": "golang.org/x/net",
             "purl": "",
-            "version": "v0.63.0"
+            "version": "v0.65.0"
           },
           {
             "name": "golang.org/x/oauth2",
@@ -1949,17 +1949,17 @@
           {
             "name": "golang.org/x/sys",
             "purl": "",
-            "version": "v0.50.0"
+            "version": "v0.51.0"
           },
           {
             "name": "golang.org/x/term",
             "purl": "",
-            "version": "v0.48.0"
+            "version": "v0.49.0"
           },
           {
             "name": "golang.org/x/text",
             "purl": "",
-            "version": "v0.44.0"
+            "version": "v0.45.0"
           },
           {
             "name": "golang.org/x/time",
@@ -1969,7 +1969,7 @@
           {
             "name": "golang.org/x/tools",
             "purl": "",
-            "version": "v0.52.0"
+            "version": "v0.53.0"
           },
           {
             "name": "gomodules.xyz/jsonpatch/v2",
