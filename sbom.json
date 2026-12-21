@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T17:52:48Z",
+  "generated": "2026-12-21T09:21:08Z",
   "image": "traefik",
   "tags": {
     "latest": {
@@ -4297,9 +4297,9 @@
       }
     },
     "pkg-latest": {
-      "app_version": "3.7.21_1",
+      "app_version": "3.7.23",
       "arch": "amd64",
-      "generated": "2026-12-13T23:11:12Z",
+      "generated": "2026-12-21T09:20:20Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -4588,7 +4588,7 @@
               "MIT"
             ],
             "name": "traefik",
-            "version": "3.7.21_1"
+            "version": "3.7.23"
           }
         ],
         "go": [
@@ -4815,12 +4815,12 @@
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/ec2",
             "purl": "",
-            "version": "v1.203.1"
+            "version": "v1.205.0"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/ecs",
             "purl": "",
-            "version": "v1.53.15"
+            "version": "v1.53.16"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding",
@@ -4850,7 +4850,7 @@
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/ssm",
             "purl": "",
-            "version": "v1.56.13"
+            "version": "v1.57.0"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/sso",
@@ -4975,7 +4975,7 @@
           {
             "name": "github.com/deepmap/oapi-codegen",
             "purl": "",
-            "version": "v1.9.1"
+            "version": "v1.10.0"
           },
           {
             "name": "github.com/desertbit/timer",
@@ -4995,12 +4995,12 @@
           {
             "name": "github.com/docker/cli",
             "purl": "",
-            "version": "v29.8.1+incompatible"
+            "version": "v29.10.2+incompatible"
           },
           {
             "name": "github.com/docker/go-connections",
             "purl": "",
-            "version": "v0.8.1"
+            "version": "v0.8.2"
           },
           {
             "name": "github.com/docker/go-units",
@@ -5068,6 +5068,11 @@
             "version": "v3.14.2"
           },
           {
+            "name": "github.com/go-acme/huaweicloudv3dns",
+            "purl": "",
+            "version": "v0.1.225"
+          },
+          {
             "name": "github.com/go-acme/jdcloud-sdk-go",
             "purl": "",
             "version": "v1.64.0"
@@ -5075,7 +5080,7 @@
           {
             "name": "github.com/go-acme/lego/v5",
             "purl": "",
-            "version": "v5.7.0"
+            "version": "v5.10.3"
           },
           {
             "name": "github.com/go-acme/tencentclouddnspod",
@@ -5418,11 +5423,6 @@
             "version": "v1.5.0"
           },
           {
-            "name": "github.com/huaweicloud/huaweicloud-sdk-go-v3",
-            "purl": "",
-            "version": "v0.1.223"
-          },
-          {
             "name": "github.com/imdario/mergo",
             "purl": "",
             "version": "v0.3.16"
@@ -5575,7 +5575,7 @@
           {
             "name": "github.com/miekg/dns",
             "purl": "",
-            "version": "v1.1.73"
+            "version": "v1.1.74"
           },
           {
             "name": "github.com/mimuret/golang-iij-dpf",
@@ -5620,12 +5620,12 @@
           {
             "name": "github.com/moby/moby/api",
             "purl": "",
-            "version": "v1.56.0"
+            "version": "v1.57.1"
           },
           {
             "name": "github.com/moby/moby/client",
             "purl": "",
-            "version": "v0.6.0"
+            "version": "v0.6.4"
           },
           {
             "name": "github.com/modern-go/concurrent",
@@ -5655,7 +5655,7 @@
           {
             "name": "github.com/nrdcg/bunny-go",
             "purl": "",
-            "version": "v0.1.0"
+            "version": "v0.2.0"
           },
           {
             "name": "github.com/nrdcg/desec",
@@ -5665,7 +5665,7 @@
           {
             "name": "github.com/nrdcg/freemyip",
             "purl": "",
-            "version": "v0.3.0"
+            "version": "v0.3.1"
           },
           {
             "name": "github.com/nrdcg/goacmedns",
@@ -5685,7 +5685,7 @@
           {
             "name": "github.com/nrdcg/namesilo",
             "purl": "",
-            "version": "v0.5.0"
+            "version": "v0.5.1"
           },
           {
             "name": "github.com/nrdcg/nodion",
@@ -6073,9 +6073,9 @@
             "version": "v3.6.14"
           },
           {
-            "name": "go.mongodb.org/mongo-driver",
+            "name": "go.mongodb.org/mongo-driver/v2",
             "purl": "",
-            "version": "v1.17.10"
+            "version": "v2.10.1"
           },
           {
             "name": "go.opentelemetry.io/auto/sdk",
@@ -6225,7 +6225,7 @@
           {
             "name": "golang.org/x/crypto",
             "purl": "",
-            "version": "v0.59.0"
+            "version": "v0.61.0"
           },
           {
             "name": "golang.org/x/exp",
@@ -6240,7 +6240,7 @@
           {
             "name": "golang.org/x/net",
             "purl": "",
-            "version": "v0.63.0"
+            "version": "v0.65.0"
           },
           {
             "name": "golang.org/x/oauth2",
@@ -6255,17 +6255,17 @@
           {
             "name": "golang.org/x/sys",
             "purl": "",
-            "version": "v0.50.0"
+            "version": "v0.51.0"
           },
           {
             "name": "golang.org/x/term",
             "purl": "",
-            "version": "v0.48.0"
+            "version": "v0.49.0"
           },
           {
             "name": "golang.org/x/text",
             "purl": "",
-            "version": "v0.44.0"
+            "version": "v0.45.0"
           },
           {
             "name": "golang.org/x/time",
@@ -6315,7 +6315,7 @@
           {
             "name": "gopkg.in/ini.v1",
             "purl": "",
-            "version": "v1.67.3"
+            "version": "v1.68.0"
           },
           {
             "name": "gopkg.in/natefinch/lumberjack.v2",
@@ -6340,22 +6340,22 @@
           {
             "name": "k8s.io/api",
             "purl": "",
-            "version": "v0.36.5"
+            "version": "v0.36.8"
           },
           {
             "name": "k8s.io/apiextensions-apiserver",
             "purl": "",
-            "version": "v0.36.5"
+            "version": "v0.36.8"
           },
           {
             "name": "k8s.io/apimachinery",
             "purl": "",
-            "version": "v0.36.5"
+            "version": "v0.36.8"
           },
           {
             "name": "k8s.io/client-go",
             "purl": "",
-            "version": "v0.36.5"
+            "version": "v0.36.8"
           },
           {
             "name": "k8s.io/klog/v2",
